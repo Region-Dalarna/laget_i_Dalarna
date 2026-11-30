@@ -27,7 +27,7 @@ if(uppdatera_data == TRUE){
   }
   
   Output_mapp = here("Figurer","/")
-  spara_figur = FALSE
+  spara_figur = TRUE
   
   ######################################################
   ### Uppdateras automatiskt vid körning av skript   ###
@@ -147,23 +147,15 @@ if(uppdatera_data == TRUE){
   
   
   # Småhuspriser - 2 diagram
-  # gg_smahuspriser <- rdverktyg::funktion_upprepa_forsok_om_fel( function() {
-  #   rddiagramkatalog::diagram_smahuspriser(
-  #     skriv_diagramfil = spara_figur,
-  #     utmapp = Output_mapp,
-  #     stodlinjer_avrunda_fem = FALSE,
-  #     returnera_data = TRUE,
-  #     returnera_figur = TRUE)
-  # }, hoppa_over = hoppa_over_felhantering)
-  
-  source(here("Skript","diagram_smahuspriser_SCB.R"), encoding="UTF-8")
-  gg_smahuspriser <- rdverktyg::funktion_upprepa_forsok_om_fel( function() {diagram_smahuspriser(spara_figur = spara_figur, 
-                                                                                                 output_mapp = Output_mapp,
-                                                                                                 stodlinjer_avrunda_fem = FALSE,
-                                                                                                 returnera_data = TRUE, 
-                                                                                                 returnera_figur = TRUE)
+  gg_smahuspriser <- rdverktyg::funktion_upprepa_forsok_om_fel( function() {
+    rddiagramkatalog::diag_smahuspriser_scb(
+      skriv_diagramfil = spara_figur,
+      utmapp = Output_mapp,
+      stodlinjer_avrunda_fem = FALSE,
+      returnera_data = TRUE,
+      returnera_figur = TRUE)
   }, hoppa_over = hoppa_over_felhantering)
-  
+
   priser_max_manad_ar <- paste(priser_df %>% filter(ar>2009,region == "Dalarna") %>%  filter(Medelpris==max(Medelpris)) %>% select(manad_long,ar),collapse = " ")
   priser_max_varde <- round(priser_df %>% filter(ar>2009,region == "Dalarna") %>%  filter(Medelpris==max(Medelpris)) %>% select(Medelpris) %>% .$Medelpris/1000,1)
   priser_senaste_manad_ar <- paste(priser_df %>% filter(Period==last(Period),region == "Dalarna") %>% select(manad_long,ar),collapse = " ")

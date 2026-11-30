@@ -1,0 +1,194 @@
+land	grupp
+Afghanistan	Övriga världen
+Albanien	Sverige och Europa
+Algeriet	Övriga världen
+Andorra	Sverige och Europa
+Angola	Övriga världen
+Antigua och Barbuda	Övriga världen
+Argentina	Övriga världen
+Armenien	Övriga världen
+Australien	Övriga världen
+Azerbajdzjan	Övriga världen
+Bahamas	Övriga världen
+Bahrain	Övriga världen
+Bangladesh	Övriga världen
+Barbados	Övriga världen
+Belarus	Övriga världen
+Belgien	Sverige och Europa
+Belize	Övriga världen
+Benin	Övriga världen
+Bhutan	Övriga världen
+Bolivia	Övriga världen
+Bosnien och Hercegovina	Sverige och Europa
+Botswana	Övriga världen
+Brasilien	Övriga världen
+Brunei	Övriga världen
+Bulgarien	Sverige och Europa
+Burkina Faso	Övriga världen
+Burundi	Övriga världen
+Centralafrikanska republiken	Övriga världen
+Chile	Övriga världen
+Colombia	Övriga världen
+Costa Rica	Övriga världen
+Cypern	Sverige och Europa
+Danmark	Sverige och Europa
+Djibouti	Övriga världen
+Dominica	Övriga världen
+Dominikanska republiken	Övriga världen
+Ecuador	Övriga världen
+Egypten	Övriga världen
+Ekvatorialguinea	Övriga världen
+El Salvador	Övriga världen
+Elfenbenskusten	Övriga världen
+Eritrea	Övriga världen
+Estland	Sverige och Europa
+Etiopien	Övriga världen
+Fiji	Övriga världen
+Filippinerna	Övriga världen
+Finland	Sverige och Europa
+Frankrike	Sverige och Europa
+Förenade arabemiraten	Övriga världen
+Gabon	Övriga världen
+Gambia	Övriga världen
+Georgien	Övriga världen
+Ghana	Övriga världen
+Grekland	Sverige och Europa
+Grenada	Övriga världen
+Guatemala	Övriga världen
+Guinea	Övriga världen
+Guinea-Bissau	Övriga världen
+Guyana	Övriga världen
+Haiti	Övriga världen
+Honduras	Övriga världen
+Indien	Övriga världen
+Indonesien	Övriga världen
+Irak	Övriga världen
+Iran	Övriga världen
+Irland	Sverige och Europa
+Island	Sverige och Europa
+Israel	Övriga världen
+Italien	Sverige och Europa
+Jamaica	Övriga världen
+Japan	Övriga världen
+Jemen	Övriga världen
+Jordanien	Övriga världen
+Kambodja	Övriga världen
+Kamerun	Övriga världen
+Kanada	Övriga världen
+Kap Verde	Övriga världen
+Kazakstan	Övriga världen
+Kenya	Övriga världen
+Kina	Övriga världen
+Kirgizistan	Övriga världen
+Kiribati	Övriga världen
+Komorerna	Övriga världen
+Kongo-Brazzaville	Övriga världen
+Kongo-Kinshasa	Övriga världen
+Kroatien	Sverige och Europa
+Kuba	Övriga världen
+Kuwait	Övriga världen
+Laos	Övriga världen
+Lesotho	Övriga världen
+Lettland	Sverige och Europa
+Libanon	Övriga världen
+Liberia	Övriga världen
+Libyen	Övriga världen
+Liechtenstein	Sverige och Europa
+Litauen	Sverige och Europa
+Luxemburg	Sverige och Europa
+Madagaskar	Övriga världen
+Malawi	Övriga världen
+Malaysia	Övriga världen
+Maldiverna	Övriga världen
+Mali	Övriga världen
+Malta	Sverige och Europa
+Marocko	Övriga världen
+Marshallöarna	Övriga världen
+Mauretanien	Övriga världen
+Mauritius	Övriga världen
+Mexiko	Övriga världen
+Mikronesiska federationen	Övriga världen
+Moldavien	Sverige och Europa
+Monaco	Sverige och Europa
+Mongoliet	Övriga världen
+Montenegro	Sverige och Europa
+Moçambique	Övriga världen
+Myanmar	Övriga världen
+Namibia	Övriga världen
+Nauru	Övriga världen
+Nederländerna	Sverige och Europa
+Nepal	Övriga världen
+Nicaragua	Övriga världen
+Niger	Övriga världen
+Nigeria	Övriga världen
+Nordkorea	Övriga världen
+Nordmakedonien	Sverige och Europa
+Norge	Sverige och Europa
+Nya Zeeland	Övriga världen
+Oman	Övriga världen
+Pakistan	Övriga världen
+Palau	Övriga världen
+Panama	Övriga världen
+Papua Nya Guinea	Övriga världen
+Paraguay	Övriga världen
+Peru	Övriga världen
+Polen	Sverige och Europa
+Portugal	Sverige och Europa
+Qatar	Övriga världen
+Rumänien	Sverige och Europa
+Rwanda	Övriga världen
+Ryssland	Sverige och Europa
+Saint Kitts och Nevis	Övriga världen
+Saint Lucia	Övriga världen
+Saint Vincent och Grenadinerna	Övriga världen
+Salomonöarna	Övriga världen
+Samoa	Övriga världen
+San Marino	Sverige och Europa
+Saudiarabien	Övriga världen
+Schweiz	Sverige och Europa
+Senegal	Övriga världen
+Serbien	Sverige och Europa
+Seychellerna	Övriga världen
+Sierra Leone	Övriga världen
+Singapore	Övriga världen
+Slovakien	Sverige och Europa
+Slovenien	Sverige och Europa
+Somalia	Övriga världen
+Spanien	Sverige och Europa
+Sri Lanka	Övriga världen
+Storbritannien	Sverige och Europa
+Sudan	Övriga världen
+Surinam	Övriga världen
+Sverige	Sverige och Europa
+Swaziland	Övriga världen
+Sydafrika	Övriga världen
+Sydkorea	Övriga världen
+Sydsudan	Övriga världen
+Syrien	Övriga världen
+São Tomé och Príncipe	Övriga världen
+Tadzjikistan	Övriga världen
+Tanzania	Övriga världen
+Tchad	Övriga världen
+Thailand	Övriga världen
+Tjeckien	Sverige och Europa
+Togo	Övriga världen
+Tonga	Övriga världen
+Trinidad och Tobago	Övriga världen
+Tunisien	Övriga världen
+Turkiet	Övriga världen
+Turkmenistan	Övriga världen
+Tuvalu	Övriga världen
+Tyskland	Sverige och Europa
+USA	Övriga världen
+Uganda	Övriga världen
+Ukraina	Sverige och Europa
+Ungern	Sverige och Europa
+Uruguay	Övriga världen
+Uzbekistan	Övriga världen
+Vanuatu	Övriga världen
+Venezuela	Övriga världen
+Vietnam	Övriga världen
+Zambia	Övriga världen
+Zimbabwe	Övriga världen
+Österrike	Sverige och Europa
+Östtimor	Övriga världen
